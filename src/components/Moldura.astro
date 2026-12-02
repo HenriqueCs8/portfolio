@@ -1,7 +1,8 @@
 ---
 import { site, secoes, dois } from '../lib/site';
+import LogoHc8 from './LogoHc8.astro';
 interface Props {
-  // páginas avulsas: só marca, volta ao portfólio e tema
+  // páginas avulsas: só o logo, volta ao portfólio e tema
   simples?: boolean;
 }
 const { simples = false } = Astro.props;
@@ -12,9 +13,9 @@ const marca = site.marca ?? site.nome;
 <header class="topo">
   {
     simples ? (
-      <a class="topo-nome" href="/" aria-label={`${marca}, ir para o portfólio`}>{marca}</a>
+      <a class="topo-nome" href="/" aria-label={`${marca}, ir para o portfólio`}><LogoHc8 decorativo /></a>
     ) : (
-      <a class="topo-nome" href="#topo" aria-label={`${marca}, voltar ao início`}>{marca}</a>
+      <a class="topo-nome" href="#topo" aria-label={`${marca}, voltar ao início`}><LogoHc8 decorativo /></a>
     )
   }
   <div class="topo-dir">

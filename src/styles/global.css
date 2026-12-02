@@ -41,6 +41,7 @@
   --cheio-enche: var(--destaque);
   --cheio-tinta: var(--fundo);
   --selecao-texto: var(--texto);
+  --hc8-vinho: #b03a57; /* teclas do logo: o vinho clareado até passar de 3:1 sobre o preto */
 }
 
 /* tema claro */
@@ -76,6 +77,7 @@
   --cheio-enche: #0e0c0c;
   --cheio-tinta: #f6f1f1;
   --selecao-texto: #f6f1f1;
+  --hc8-vinho: #7a1a2f; /* teclas do logo no fundo claro */
 }
 
 :root {
@@ -279,9 +281,12 @@ main > section {
   mask-image: linear-gradient(#000 50%, transparent);
 }
 .topo-nome {
-  font-weight: 600;
+  /* o logo tem 1,08em de altura: 20px de fonte dá 21,6px, dentro dos 64px do topo */
+  display: inline-flex;
+  align-items: center;
+  font-size: 20px;
+  line-height: 1;
   text-decoration: none;
-  letter-spacing: 0.04em; /* a marca é toda em maiúsculas */
   padding: 12px 0;
 }
 .topo-dir {
